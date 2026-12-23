@@ -3,7 +3,7 @@
 
 package:
   name: r-spatialsample
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 22a6e68e2c83bc389591c75745e1197b3c631ee8dd9d9d3d01d60c49ae89675f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
